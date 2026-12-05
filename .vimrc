@@ -15,7 +15,7 @@ set laststatus=2
 set statusline+=%F\ %l\:%c
 set number
 set tabstop=2
-set softtabstop=2
+set softtabstop=0
 set shiftwidth=2
 set expandtab
 set hlsearch
