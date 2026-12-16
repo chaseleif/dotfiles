@@ -1,0 +1,8 @@
+! /usr/share/X11/app-defaults/XScreenSaver
+XScreenSaver*Dialog.headingFont:	mono bold 26
+XScreenSaver*Dialog.bodyFont:	mono 22
+XScreenSaver*Dialog.errorFont:	mono bold 22
+XScreenSaver*Dialog.labelFont:	mono bold 22
+XScreenSaver*Dialog.unameFont:	mono 20
+XScreenSaver*Dialog.buttonFont:	mono bold 22
+XScreenSaver*Dialog.dateFont:	mono 16
