@@ -30,6 +30,7 @@ hi Type ctermfg=LightGreen
 set colorcolumn=81
 hi ColorColumn ctermbg=DarkGrey
 filetype plugin indent off
+hi Search cterm=NONE ctermbg=DarkGray ctermfg=LightGreen
 
 hi DiffAdd ctermfg=White ctermbg=DarkGreen
 hi DiffChange ctermfg=None ctermbg=None
