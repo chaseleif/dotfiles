@@ -12,6 +12,7 @@ nnoremap [8^ G$
 set laststatus=2
 ":help statusline
 " status line is filepath/filename row:col
+set mouse=a
 set statusline+=%F\ %l\:%c
 set number
 set tabstop=2
@@ -53,7 +54,7 @@ endfunction
 if !exists("autocommands_loaded")
   let autocommands_loaded = 1
   autocmd BufReadPost * call TabsOrSpaces()
-  autocmd FileType make setlocal noexpandtab
+  autocmd FileType make setlocal noexpandtab tabstop=2
   autocmd BufNewFile,BufRead *.ebuild setlocal noexpandtab tabstop=2
   autocmd BufWritePost * if getline(1) =~ '^#!.*'
     \ | silent execute '!chmod +x ' . shellescape(expand('%')) | endif
