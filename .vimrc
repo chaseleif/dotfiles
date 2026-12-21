@@ -13,8 +13,8 @@ set laststatus=2
 ":help statusline
 " status line is filepath/filename row:col
 set mouse=a
-highlight User1 ctermfg=Green ctermbg=Black
-let &statusline .= '%1*%{&expandtab ? "spaces " : "tabs   "}%*'
+highlight User1 cterm=bold ctermfg=DarkGreen ctermbg=Black
+let &statusline .= '%1*%{&expandtab ? "spaces] " : "   tabs] "}%*'
 set statusline+=%F\ %l\:%c
 set number
 set tabstop=2
