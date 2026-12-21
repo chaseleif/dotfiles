@@ -13,6 +13,8 @@ set laststatus=2
 ":help statusline
 " status line is filepath/filename row:col
 set mouse=a
+highlight User1 ctermfg=Green ctermbg=Black
+let &statusline .= '%1*%{&expandtab ? "spaces " : "tabs   "}%*'
 set statusline+=%F\ %l\:%c
 set number
 set tabstop=2
@@ -39,6 +41,7 @@ hi DiffDelete ctermfg=LightBlue ctermbg=Red
 hi DiffText ctermfg=Yellow ctermbg=Red
 
 nnoremap <silent> zx :syntax sync fromstart<CR>
+nnoremap <silent> t :setlocal expandtab!<CR>
 
 function TabsOrSpaces()
   if getfsize(bufname("%")) > 256000
