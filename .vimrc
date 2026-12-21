@@ -14,8 +14,10 @@ set laststatus=2
 " status line is filepath/filename row:col
 set mouse=a
 highlight User1 cterm=bold ctermfg=DarkGreen ctermbg=Black
+highlight User2 cterm=bold ctermfg=Cyan ctermbg=Black
+highlight StatusLine ctermfg=Black ctermbg=Black
 let &statusline .= '%1*%{&expandtab ? "spaces] " : "   tabs] "}%*'
-set statusline+=%F\ %l\:%c
+let &statusline .= '%2*%F %l:%c%*'
 set number
 set tabstop=2
 set softtabstop=0
