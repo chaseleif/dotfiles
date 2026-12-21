@@ -26,3 +26,4 @@ export EDITOR=$(which vim)
 #fi
 #echo ""
 #~/.local/share/emptyTrash.sh
+export LESS='-R --mouse --wheel-lines=1'
