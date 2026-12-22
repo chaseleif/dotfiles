@@ -16,7 +16,7 @@ set mouse=a
 highlight User1 cterm=bold ctermfg=DarkGreen ctermbg=Black
 highlight User2 cterm=bold ctermfg=Cyan ctermbg=Black
 highlight StatusLine ctermfg=Black ctermbg=Black
-let &statusline .= '%1*%{&expandtab ? "spaces] " : "   tabs] "}%*'
+let &statusline .= '%1*%{&expandtab ? "[spaces] " : "[ tabs ] "}%*'
 let &statusline .= '%2*%F %l:%c%*'
 set number
 set tabstop=2
