@@ -8,16 +8,30 @@
 nnoremap [7^ gg
 " nnoremap (ctrl+v)(ctrl+end) to G (end of file)
 nnoremap [8^ G$
-" status bar is line above insert-mode cursor row
-set laststatus=2
-":help statusline
-" status line is filepath/filename row:col
+" mwheel scroll
 set mouse=a
+":help statusline
+" status bar is line above insert/mode row
+set laststatus=2
+" status line text
 highlight User1 cterm=bold ctermfg=DarkGreen ctermbg=Black
-highlight User2 cterm=bold ctermfg=Cyan ctermbg=Black
-highlight StatusLine ctermfg=Black ctermbg=Black
-let &statusline .= '%1*%{&expandtab ? "[spaces] " : "[ tabs ] "}%*'
-let &statusline .= '%2*%F %l:%c%*'
+highlight User2 cterm=bold ctermfg=DarkBlue ctermbg=Black
+" fillchar color (standout so reversed)
+highlight StatusLine ctermfg=Black ctermbg=DarkBlue
+highlight StatusLineNC ctermfg=Black ctermbg=DarkBlue
+highlight VertSplit ctermfg=Black ctermbg=DarkBlue
+" fill chars for active/inactive/vert
+set fillchars+=stl:.,stlnc:.,vert:.
+" let &fillchars .= ',vert:' . nr2char(0xA0)
+" use non-breaking spaces \u00a0 to prevent filling in with fill chars
+" [spaces] or [ tabs ]
+let &statusline .= '%1*%{&expandtab ? "[spaces]" : "[\u00a0tabs\u00a0]"}%*'
+" filepath/filename line:col
+let &statusline .= "%1*\u00a0%F %l:%c\u00a0%*"
+" split lhs and rhs with User2 color
+let &statusline .= '%='
+" rhs is a non-breaking space, specify User2 color for vsplit
+let &statusline .= "%2*\u00a0%*"
 set number
 set tabstop=2
 set softtabstop=0
@@ -33,7 +47,7 @@ hi PreProc ctermfg=LightBlue
 hi Statement ctermfg=Yellow
 hi Type ctermfg=LightGreen
 set colorcolumn=81
-hi ColorColumn ctermbg=DarkGrey
+hi ColorColumn ctermbg=DarkBlue
 filetype plugin indent off
 hi Search cterm=NONE ctermbg=DarkGray ctermfg=LightGreen
 
