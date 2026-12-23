@@ -30,8 +30,10 @@ let &statusline .= '%1*%{&expandtab ? "[spaces]" : "[\u00a0tabs\u00a0]"}%*'
 let &statusline .= "%1*\u00a0%F %l:%c\u00a0%*"
 " split lhs and rhs with User2 color
 let &statusline .= '%='
-" rhs is a non-breaking space, specify User2 color for vsplit
+" rhs is just a non-breaking space, specify User2 color for vsplit
 let &statusline .= "%2*\u00a0%*"
+" with the taghelper plugin: https://github.com/mgedmin/taghelper.vim.git
+" let &statusline .= "%1*%{taghelper#curtag()}%*"
 set number
 set tabstop=2
 set softtabstop=0
